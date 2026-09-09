@@ -1,8 +1,8 @@
 const GIKAI_NEWS = [
   {
-    "date": "2026年09月02日",
-    "title": "令和8年第3回四万十町議会定例会の開会について",
-    "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12492"
+    "date": "2026年09月09日",
+    "title": "令和８年第３回四万十町議会定例会の日程（予定）",
+    "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12519"
   },
   {
     "date": "2026年03月16日",
